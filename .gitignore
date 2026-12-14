@@ -1,0 +1,49 @@
+# Python virtual environments & bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+backend/venv/
+backend/app/**/__pycache__/
+backend/app/__pycache__/
+
+# Node & Frontend dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+*.db
+dropgrid.db
+
+# IDE local state
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/shelf/
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project presentation & report deliverables (kept out of repository)
+POSTER.*
+PROJECT_REPORT.*
+5_MIN_DEMO_SCRIPT.*
+*.pdf
+*.apk
+frontend/android/**/build/
+frontend/android/.gradle/

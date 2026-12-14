@@ -1,0 +1,9 @@
+{
+  "appId": "com.dropgrid.app",
+  "appName": "DropGrid",
+  "webDir": "dist",
+  "server": {
+    "cleartext": true,
+    "androidScheme": "http"
+  }
+}
